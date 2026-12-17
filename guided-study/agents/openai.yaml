@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guided Study"
+  short_description: "Curriculum study with custom pacing, pre-tests, and review"
+  default_prompt: "Use $guided-study to guide my uploaded curriculum, set my study days and optional deadline, and lead one step at a time."
