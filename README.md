@@ -6,7 +6,13 @@ Upload your course material, choose your study days, and let the AI guide the re
 
 [Download the latest skill package](https://github.com/mossyfrogus/guided-study/releases/latest/download/guided-study.zip), then extract it and follow the steps below.
 
-You can also open the [skill instructions](guided-study/SKILL.md) directly. The workflow is self-contained; the optional `agents/openai.yaml` supplies skill UI metadata.
+You can also open the [skill instructions](guided-study/SKILL.md) directly.
+
+### What do I do with the `agents` folder?
+
+For an ordinary chat, nothing: attach or paste **only `guided-study/SKILL.md`**, along with your course material. You do not need to upload, edit, or configure the `agents` folder.
+
+The optional `agents/openai.yaml` file supplies Codex's display name, short description, and suggested starting prompt. It does not contain extra tutors or teaching instructions. If you install the folder as a native skill, leave it in place alongside `SKILL.md` and follow your app's installation instructions. All teaching behavior is in `SKILL.md`.
 
 ## Start in a chat
 
@@ -29,7 +35,10 @@ The workflow is contained in that one SKILL.md file. Native skill installation i
 - A table shows your study sessions, source locations, reading amounts, and review work.
 - Each reading batch starts with what to look for and understand.
 - You can take an optional pre-test to see whether some reading can be waived. A waiver is not a guarantee of exam readiness.
-- Questions explore your understanding and help you apply it. Later sessions check what you retained before providing a recap.
+- Questions explore your understanding and help you apply it. Reading stays in a sensible sequence; practice mixes topics within the completed batch, and later review mixes previously studied topics while giving weak areas more attention.
+- When an answer reveals a gap, the AI uses your reasoning to explain the missing connection, with a familiar analogy or concrete example when useful. It connects that explanation back to the course concept before giving you a fresh check.
+- When a picture helps, the tutor can generate an illustration in ChatGPT Desktop or draw a diagram in Claude Desktop, depending on the tools available in your chat. It explains what to notice and follows up with a fresh question. A text sketch or table works when graphics are unavailable. You can ask for more visuals, more detail, or a shorter explanation at any time.
+- Later sessions check what you retained before providing a recap. Immediate success after teaching is kept separate from later independent recall.
 - Missed days or extra reading change the remaining plan. The AI asks about any unrecorded work before assuming you missed it.
 - At the session's end, choose **Continue studying** for more practice or more reading, or **End session** to preserve progress.
 
@@ -37,7 +46,7 @@ The workflow is contained in that one SKILL.md file. Native skill installation i
 
 Explain your answer in your own words and share what led you to it. You do not need a polished response. If you are unsure, say what you understand so far and where you get stuck. “I don't know” is useful—it tells the AI to help rather than keep you guessing.
 
-You can say **Clarify the question**, **Give me a hint**, **Show an example**, or **Explain it directly**. Clarifying confusing wording does not count against your understanding. Asking for help is welcome; the AI keeps track of support so it can revisit the topic later.
+You can say **Clarify the question**, **Give me a hint**, **Show an example**, **Show me a diagram**, **Illustrate that analogy**, **Stick to text**, **Use an analogy**, or **Explain it directly**. Clarifying confusing wording does not count against your understanding. Asking for help is welcome; the AI keeps track of support so it can revisit the topic later.
 
 ## End safely
 
@@ -58,4 +67,4 @@ The package contains no personal study history, question bank, or account creden
 
 ## Validation
 
-The skill passed structural validation and independent scenario review covering missed study days, extra reading, partial reading waivers, unsupported versus assisted answers, and checkpoint recovery. A real study session in your chosen app is still needed to verify that app's behavior. This is a reusable instruction workflow, not a standalone application or a guarantee of learning outcomes.
+The original version passed structural validation and independent scenario review covering missed study days, extra reading, partial reading waivers, unsupported versus assisted answers, and checkpoint recovery. The teaching and mixed-review refinements have been structurally checked and manually reviewed; they still need learner trials. A real study session in your chosen app is still needed to verify that app's behavior. This is a reusable instruction workflow, not a standalone application or a guarantee of learning outcomes.
