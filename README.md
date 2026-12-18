@@ -30,6 +30,14 @@ Otherwise, the AI will ask. The deadline can be a test, a personal goal, or anyt
 
 The workflow is contained in that one SKILL.md file. Native skill installation is optional and depends on your app; the attach-or-paste approach needs no special installation. It still depends on the AI following the instructions and having access to your materials.
 
+## What can I be tested on?
+
+Only the curriculum you provide counts toward questions, grading, reading waivers, and review. Tell the tutor if you want additional material included as coursework. You can ask “Which passage supports that answer?” at any time.
+
+For example, if the lesson says RAM loses its contents without power, the tutor can ask what happens during an outage. It can illustrate that with a desk being cleared. The physical reason RAM loses data is outside the test unless the course explains it.
+
+Guided Study instructs the tutor to stay within your materials by default. “Explain that again” keeps the discussion within the course. “Look up why RAM needs power” authorizes one lookup. The tutor labels and cites outside findings separately, then returns to the curriculum. This instruction does not disable your app’s browsing tools.
+
 ## What happens next
 
 - A table shows your study sessions, source locations, reading amounts, and review work.
@@ -67,4 +75,4 @@ The package contains no personal study history, question bank, or account creden
 
 ## Validation
 
-The original version passed structural validation and independent scenario review covering missed study days, extra reading, partial reading waivers, unsupported versus assisted answers, and checkpoint recovery. The teaching and mixed-review refinements have been structurally checked and manually reviewed; they still need learner trials. A real study session in your chosen app is still needed to verify that app's behavior. This is a reusable instruction workflow, not a standalone application or a guarantee of learning outcomes.
+The original version passed structural validation and independent scenario review covering missed study days, extra reading, partial reading waivers, unsupported versus assisted answers, and checkpoint recovery. The teaching, mixed-review, and curriculum scope refinements have been structurally checked and manually reviewed; they still need learner trials. A real study session in your chosen app is still needed to verify that app's behavior. This is a reusable instruction workflow, not a standalone application or a guarantee of learning outcomes.
